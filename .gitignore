@@ -1,0 +1,19 @@
+# Build output
+target/
+
+# IDE and local tooling
+.idea/
+*.iml
+.vscode/
+.github/modernize/
+
+# Local secrets and configuration
+src/main/resources/application.properties
+src/main/resources/application-local.properties
+.env
+.env.*
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
